@@ -1,6 +1,8 @@
-This template uses Android immersive mode witch is only compatible with Android 19 or greater.
+This template uses [Android immersive mode](https://developer.android.com/training/system-ui/immersive.html) witch is only compatible with Android 19 or greater.
+
 If you want to compile your app in a lower version than 19, you have to remove the immersive mode.
 To do that, you just have to comment the content of SetSystemUiVisibility function in "YourAppTemplate\resources\android\com\YourStudioName\YourAppName\YourAppName.java" :
+
 
 ```
 private void SetSystemUiVisibility()
