@@ -1,4 +1,4 @@
-You may have some problems with your BennuGD application and use of multi task of Android. To avoid black screen problems, application restarts or leak memory, you can use this trick :
+You may have some problems with your BennuGD application and use of multi task of Android. To avoid black screen problems, application restarts or leak memory, you can use this BennuGD code :
 
 ```
   Function idle_android();
@@ -20,7 +20,7 @@ You may have some problems with your BennuGD application and use of multi task o
   End
 ```
 
-Put this folowing code in your main loop : 
+Put this folowing code in your main BennuGD app loop : 
 ```
   if(os_id==1003 and !focus_status)
       idle_android();
